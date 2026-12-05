@@ -364,7 +364,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].position` | integer |  |
 | `results[].reference` | string |  |
 | `results[].was_price` | number |  |
-| `results[].shipped_by` | object |  |
+| `results[].shipped_by` | null |  |
 | `results[].review_count` | integer |  |
 | `results[].price_display` | string |  |
 | `results[].rating_display` | string |  |
