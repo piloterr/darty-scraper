@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Darty Product API](#darty-product-api) | `/v2/darty/product` | 2 | Read one Darty product sheet from a product URL or a Darty product id. You get price, brand, availability, rating, and specifications. |
-| [Darty Search API](#darty-search-api) | `/v2/darty/search` | 2 | Search Darty by keyword or search URL and page through the listing. Each card has title, price, brand, seller, and product link. |
+| [Darty Product API](#darty-product-api) | `/v2/darty/product` | 200 | Read one Darty product sheet from a product URL or a Darty product id. You get price, brand, availability, rating, and specifications. |
+| [Darty Search API](#darty-search-api) | `/v2/darty/search` | 200 | Search Darty by keyword or search URL and page through the listing. Each card has title, price, brand, seller, and product link. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one Darty product sheet from a product URL or a Darty product id. You get price, brand, availability, rating, and specifications.
 
-`GET | POST https://api.piloterr.com/v2/darty/product` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/darty/product` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -208,7 +208,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search Darty by keyword or search URL and page through the listing. Each card has title, price, brand, seller, and product link.
 
-`GET | POST https://api.piloterr.com/v2/darty/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/darty/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -415,7 +415,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/darty/product` **2**, `/v2/darty/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/darty/product` **200**, `/v2/darty/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Darty API return?
 
